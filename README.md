@@ -52,7 +52,7 @@ sdu-smart-classroom-review/
 
 ## 安装与使用
 
-1、发给ai agent：帮我安装GitHub上这个skill：win-job/sdu-smart-classroom-revie
+1.发给ai agent：帮我安装GitHub上这个skill：win-job/sdu-smart-classroom-revie
    或将整个文件夹放入你的 Agent Skills 目录，例如：
    - Windows：`C:\Users\<用户名>\.agents\skills\sdu-smart-classroom-review`
    - 或当前环境的自定义 skills 目录
