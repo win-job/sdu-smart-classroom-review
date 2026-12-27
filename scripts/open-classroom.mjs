@@ -52,4 +52,4 @@ try {
 
 await task.handOff();
 console.log("HANDOFF_OK", NAME);
-console.log("下一步：把登录教程发给用户（哪个 ego lite 窗口、在哪里登录、成功回复「已登录」）；若课程名/地点未知一并询问，地点仅支持图西/电子楼/图东/文学楼。用户回复「已登录」后再运行 snapshot-classroom.mjs。");
+console.log("下一步：把登录教程发给用户（哪个 ego lite 窗口、在哪里登录、成功回复「已登录」）；若课程名/地点未知一并询问，地点仅支持图西/电子楼（松信楼）/图东/文学楼。用户回复「已登录」后再运行 snapshot-classroom.mjs。");
