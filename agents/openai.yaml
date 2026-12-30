@@ -1,7 +1,7 @@
 interface:
   display_name: "山威智慧教室复习整理"
-  short_description: "登录智慧教室自点播查课次，按选定范围输出每节复习重点 Word、逐字稿、A/B 模拟卷与考前突击重点"
-  default_prompt: "用 $sdu-smart-classroom-review 整理山威智慧教室课程回放：先确认课程和地点（仅图西、电子楼（松信楼）、图东、文学楼），找可控浏览器或经我同意装 ego lite，打开智慧教室让我登录，查课次后和我确认范围、课件与计划，再生成复习资料。"
+  short_description: "登录智慧教室自点播查课次，按选定范围输出复习重点 Word、逐字稿、A/B 模拟卷、考前突击重点与章节/分段背诵版 HTML"
+  default_prompt: "用 $sdu-smart-classroom-review 整理山威智慧教室课程回放：先确认课程和地点（仅图西、电子楼（松信楼）、图东、文学楼），找可控浏览器或经我同意装 ego lite，打开智慧教室让我登录，查课次后和我确认范围（含是否需要章节背诵版 HTML）、课件与计划，再生成复习资料。"
   icon_small: "./assets/icon.svg"
   icon_large: "./assets/icon.svg"
   brand_color: "#0B5CAD"
