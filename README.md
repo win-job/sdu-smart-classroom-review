@@ -57,12 +57,10 @@ sdu-smart-classroom-review/
 
 ## 安装与使用
 
-1. 将整个文件夹放入你的 Agent Skills 目录，例如：
-   - Windows：`C:\Users\<用户名>\.agents\skills\sdu-smart-classroom-review`
-   - 或当前环境的自定义 skills 目录
-2. 确保 `SKILL.md` 在其根目录，且 `scripts/`、`references/` 保持相对位置不变
-3. 在对话中提及「山威/山大威海 智慧教室」「课程回放」「自点播」「第几节课」「课堂逐字稿」「复习重点」「考前突击」「模拟卷」「背诵版 HTML」「章节重点」等关键词，或者直接点名 `sdu-smart-classroom-review`
-4. 按 Skill 引导提供 **课程名称**、**上课地点**（图西/电子楼（松信楼）/图东/文学楼）并完成登录
+1.发给ai代理：帮我安装GitHub上这个技能：win-job/sdu-smart-classroom-revie 
+2.在对话中提及「山威/山大威海智慧教室」「课程回放」「自点播」「第三几节课」「课堂逐字稿」「复习重点」「考前冲」「模拟卷」等关键词，或者直接点名sdu-smart-classroom-review，例如：
+直接对ai说：使用sdu-smart-classroom-review帮助我总结xxx课程复习重点
+3.按技能引导提供课程名称、上课地点（图西/电子楼（松信楼）/图东/文学楼）并完成登录 5.帮助ai完成登录并提供课程信息后，ai代理就可以自动化整理啦
 
 ## 依赖
 
