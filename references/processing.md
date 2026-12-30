@@ -97,16 +97,22 @@ lark-cli drive +update-title --url "<docUrl>" --title "《<课程>》<日期>_<�
 - 给知识点标页码格式：`【课件：《<文件名>》第 N 页】`。一页里找不到明确依据就写「页码待核对」，不猜。多个课件重复同一知识点时，引用讲得最完整或老师强调的那一页。
 - 没课件时开头写「未结合课件」。
 
-## 5. 生成 Word / Markdown 交付物
+## 5. 生成 Word / Markdown / HTML 交付物
 
 1. 生成 `.docx` 前先读当前环境的 `word/SKILL.md`，按它的流程创建/转换；中文文件名保持与 `SKILL.md` 第八步一致。
 2. 只生成用户勾选的范围：
    - **1 每节复习重点 Word**：`《<课程>》<日期>_<课次>_复习重点.docx`，每节一个文件，不混入其他课次；
    - **2 课堂逐字稿 Markdown**：`《<课程>》_<日期>_<课次>_课堂逐字稿.md`；
    - **3 A/B 模拟卷 Word**：`《<课程>》<范围>_模拟卷A.docx` 和 `..._模拟卷B.docx`，每份卷末附参考答案与解析；
-   - **4 考前突击重点 Word**：`《<课程>》考前突击重点.docx`，合并**所有选中课次**做综合重点。
-3. 有本地课件时：选项 1 和 4 的知识点后标注课件页码；考前突击里可加一列「课件位置」。
+   - **4 考前突击重点 Word**：`《<课程>》考前突击重点.docx`，合并**所有选中课次**做综合重点；
+   - **5 章节/分段背诵版 HTML**：按章 `<课程名>_第X章_背诵版.html` 或按课次组 `<课程名>_<起始课次>-<结束课次>_背诵版.html`；复制 `assets/recitation-template.html` 填写，严格按 `references/recitation-html.md` 复核老师原话与重点归属。
+3. 有本地课件时：选项 1、4、5 的知识点后标注课件页码；考前突击里可加一列「课件位置」。
 4. Word 文档检查标题层级、表格边框、序号、加粗是否正常；中文不要乱码，公式符号清楚（不用乱码上下标）。
+5. 选项 5 必须运行校验（逐字稿保留到校验通过后再清理）：
+   ```powershell
+   python "<SKILL_DIR>\scripts\verify_recitation_html.py" "<背诵版.html>" --transcript "<逐字稿1.md>" --transcript "<逐字稿2.md>"
+   ```
+   校验 0 error 后再人工抽查“重点句之后是否跨过过渡语误收下一内容”；HTML 单文件离线打开，老师原话不参与遮罩。
 
 ## 6. 交付前清理清单
 
@@ -119,7 +125,7 @@ lark-cli drive +update-title --url "<docUrl>" --title "《<课程>》<日期>_<�
 - `notes/<note_id>/` 导出副本（逐字稿已整理进 `.md` 后）
 - 任何含 `auth_key`/`jwt_token` 的中间文件
 
-保留：项目目录里的最终 Word/Markdown 交付物、飞书智能纪要链接。交付前用 `Grep` 检查最终文档是否含 `auth_key|jwt_token|cookie`，应为 0 处。
+保留：项目目录里的最终 Word/Markdown/HTML 交付物、飞书智能纪要链接。交付前用 `Grep` 检查最终文档是否含 `auth_key|jwt_token|cookie`，应为 0 处。选项 5 的逐字稿要等 `verify_recitation_html.py` 校验通过后再按清理清单处理。
 
 ## 7. 故障兜底
 
