@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>课程名 · 第X章｜背诵版</title>
+<style>
+  :root{
+    --bg:#f5f6f8; --card:#ffffff; --ink:#1b2430; --sub:#5a6472;
+    --line:#e3e7ed; --accent:#1d5fa8; --accent-soft:#eaf2fb;
+    --note-bg:#fff7e8; --note-ink:#8a5410; --note-line:#f0d7a8;
+    --hot:#c62828; --hot-bg:#fdecec; --hot-line:#f3b6b6;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    font-size:19px;line-height:1.9;padding:34px 20px 70px}
+  .wrap{max-width:1120px;margin:0 auto}
+  header h1{font-size:30px;margin:0 0 10px;letter-spacing:.5px}
+  header .sub{color:var(--sub);font-size:16px;margin-bottom:22px}
+  .banner{background:var(--accent-soft);border-left:5px solid var(--accent);
+    border-radius:10px;padding:18px 22px;margin-bottom:22px;font-size:19px}
+  .banner b{color:var(--accent)}
+  .banner .tag{display:inline-block;background:var(--accent);color:#fff;font-size:14px;
+    padding:2px 10px;border-radius:20px;margin-right:10px;vertical-align:2px}
+  .banner .req{display:block;font-size:15px;color:var(--sub);margin-top:6px}
+  .notice{background:#fff;border:1px dashed #c9d6e8;border-radius:10px;padding:10px 16px;
+    margin-bottom:22px;font-size:14px;line-height:1.7;color:var(--sub)}
+  h2{font-size:23px;margin:34px 0 14px;padding-left:14px;border-left:5px solid var(--accent);line-height:1.4}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:20px 24px;margin-bottom:14px;display:flex;gap:24px;align-items:flex-start;
+    box-shadow:0 2px 10px rgba(20,35,60,.04)}
+  .item.strong{border-left:5px solid var(--hot)}
+  .body{flex:1 1 auto;min-width:0}
+  .body .no{display:inline-block;color:var(--accent);font-weight:700;font-size:18px;
+    margin-right:8px;min-width:26px}
+  .item.strong .body .no{color:var(--hot)}
+  .body .title{font-size:21px;font-weight:700}
+  .badge{display:inline-block;background:var(--hot-bg);color:var(--hot);
+    border:1px solid var(--hot-line);border-radius:6px;font-size:13px;font-weight:700;
+    padding:1px 8px;margin-left:10px;vertical-align:3px;white-space:nowrap}
+  .body p{margin:8px 0 0}
+  .req{flex:0 0 340px;max-width:340px;background:var(--note-bg);
+    border:1px solid var(--note-line);border-radius:10px;padding:12px 14px;
+    font-size:14px;line-height:1.65;color:var(--note-ink)}
+  .item.strong .req{background:var(--hot-bg);border-color:var(--hot-line);color:#8c2020}
+  .req .lab{display:block;font-weight:700;font-size:13px;letter-spacing:.5px;margin-bottom:4px;opacity:.85}
+  .req .quote{margin:0;font-size:14px;line-height:1.7;font-weight:500}
+  .req .gloss{font-size:13px;line-height:1.6;margin-top:6px;opacity:.9}
+  @media(max-width:860px){
+    .item{flex-direction:column;gap:12px}
+    .req{flex:1 1 auto;max-width:none;width:100%}
+    body{font-size:18px}
+  }
+
+  /* 自测：答案与关键词遮罩；老师原话不遮罩，始终可核对 */
+  .self-test-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;
+    background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:12px 16px;margin:0 0 22px;font-size:15px;color:var(--sub)}
+  .self-test-bar button{font:inherit;font-size:15px;font-weight:600;cursor:pointer;
+    border:1px solid #c9d6e8;background:#f7faff;color:var(--accent);
+    border-radius:8px;padding:6px 14px;transition:.15s}
+  .self-test-bar button:hover{background:var(--accent-soft);border-color:var(--accent)}
+  .self-test-bar button.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .tok{display:inline;border-radius:4px;padding:1px 2px;margin:0 1px;cursor:pointer;
+    color:transparent;background:#e8edf4;box-shadow:inset 0 -1px 0 #d4dde9;transition:.12s}
+  .tok.kw{background:#f7dddd;box-shadow:inset 0 -1px 0 #eab8b8}
+  .tok:hover{filter:brightness(.95)}
+  .tok.on{color:inherit;background:none;box-shadow:none;padding:0;margin:0}
+  .footnote{margin-top:28px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;color:var(--sub)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>课程名 · 第X章｜背诵版</h1>
+  <div class="sub">章节/课次主题 · 只列老师明确提到的重点；右侧附老师原话逐字核对，不把下一段内容误当重点</div>
+</header>
+
+<div class="banner">
+  <span class="tag">本章范围</span><b>章节或课次主题</b>
+  <span class="req">老师原话 [00:00:00]：「……只用于说明本段范围的老师原话……」</span>
+</div>
+
+<div class="notice">
+  本页只收录老师明确说“必记 / 要考 / 需要掌握 / 要会”的内容；每条卡片都附老师原话与时间戳供核对。指代不清或疑似 ASR 误写的内容放在“待核对”附录，不进入必背卡，宁缺毋滥。
+</div>
+
+<div class="self-test-bar">
+  <button type="button" id="btnMaskAll">全部遮住</button>
+  <button type="button" id="btnKeyOnly">只遮关键词</button>
+  <button type="button" id="btnShowAll" class="primary">一键打开</button>
+  <span>点击灰色/红色遮罩可单独揭开；右侧老师原话始终可见</span>
+</div>
+
+<main id="items">
+  <!--
+  在此插入 h2 与 .item 卡片。示例（复制后替换占位内容，data-quote 必须逐字来自对应逐字稿）：
+
+  <h2>一、小节标题</h2>
+  <div class="item strong" data-src="2026-11-01_第3节" data-time="00:12:34" data-quote="老师原话的逐字文本，允许用……省略语气词">
+    <div class="body">
+      <span class="no">1.</span><span class="title">知识点标题<span class="badge">必记</span></span>
+      <p>可直接背诵的答案；关键采分点用 <strong>加粗</strong>。</p>
+    </div>
+    <div class="req">
+      <span class="lab">老师原话 [00:12:34] · 必记</span>
+      <div class="quote">「老师原话的逐字文本，允许用……省略语气词」</div>
+      <div class="gloss">去语气词：老师掌握要求（可选）<br>【课件：《文件名》第 N 页】（可选，确认为准）</div>
+    </div>
+  </div>
+  -->
+</main>
+
+<details>
+  <summary>待核对 / 老师明确不考或只需了解（不背）</summary>
+  <p>这里只放指代不明、ASR 听不清、或老师明确说“不考/了解即可”的条目，不要放进上方必背卡片。</p>
+</details>
+
+<div class="footnote">核对口径：以老师原话与课堂逐字稿为准；若发现归属或表述不符，请以回放和课件为准。</div>
+</div>
+
+<script>
+(function(){
+  var delims='，。；、：！？“”「」（）()→ '+String.fromCharCode(32,10,9);
+  function splitText(node){
+    var t=node.nodeValue;
+    if(!t || !t.trim()) return;
+    var frag=document.createDocumentFragment(), buf='';
+    function flush(){
+      if(!buf) return;
+      var sp=document.createElement('span');
+      sp.className='tok';
+      sp.textContent=buf;
+      frag.appendChild(sp);
+      buf='';
+    }
+    for(var i=0;i<t.length;i++){
+      var ch=t.charAt(i);
+      buf+=ch;
+      if(delims.indexOf(ch)>=0) flush();
+    }
+    flush();
+    node.parentNode.replaceChild(frag,node);
+  }
+  function tokenize(root){
+    var walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{
+      acceptNode:function(n){
+        if(!n.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+        var p=n.parentNode;
+        while(p && p!==root){
+          if(p.nodeType===1 && (p.classList.contains('lab')||p.classList.contains('tok')||p.classList.contains('quote')||p.tagName==='STRONG'||p.tagName==='B')) return NodeFilter.FILTER_REJECT;
+          p=p.parentNode;
+        }
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    var nodes=[];
+    while(walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(splitText);
+    var marked=root.querySelectorAll('strong,b');
+    if(marked.length){
+      marked.forEach(function(el){ el.classList.add('tok','kw'); });
+    }else{
+      root.querySelectorAll('.tok').forEach(function(sp){
+        var t=sp.textContent;
+        if(/^[①②③④⑤]/.test(t) || /[=＝]/.test(t) ||
+           /\d+(\.\d+)?\s*(%|℃|m|米|种|类|条|个|年|月|倍)/.test(t) ||
+           /(关键|主要|最重要|核心|必须|一定|不是|而是|原因|方法|解决|导致|形成|定义|简称|又称)/.test(t)){
+          sp.classList.add('kw');
+        }
+      });
+    }
+  }
+  document.querySelectorAll('.item').forEach(function(it){
+    it.querySelectorAll('.body p, .body ul, .body ol, .req .gloss').forEach(tokenize);
+  });
+  var toks=document.querySelectorAll('.tok');
+  document.addEventListener('click',function(e){
+    var t=e.target.closest('.tok');
+    if(t) t.classList.toggle('on');
+  });
+  function set(mode){
+    toks.forEach(function(t){
+      t.classList.toggle('on', mode==='all' || (mode==='hidekw' && !t.classList.contains('kw')));
+    });
+  }
+  document.getElementById('btnMaskAll').addEventListener('click',function(){set('none')});
+  document.getElementById('btnKeyOnly').addEventListener('click',function(){set('hidekw')});
+  document.getElementById('btnShowAll').addEventListener('click',function(){set('all')});
+  set('none');
+})();
+</script>
+</body>
+</html>
