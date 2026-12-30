@@ -57,10 +57,11 @@ sdu-smart-classroom-review/
 
 ## 安装与使用
 
-1.发给ai代理：帮我安装GitHub上这个技能：win-job/sdu-smart-classroom-revie 
-2.在对话中提及「山威/山大威海智慧教室」「课程回放」「自点播」「第三几节课」「课堂逐字稿」「复习重点」「考前冲」「模拟卷」等关键词，或者直接点名sdu-smart-classroom-review，例如：
+- 发给ai代理：帮我安装GitHub上这个技能：win-job/sdu-smart-classroom-revie 
+- 在对话中提及「山威/山大威海智慧教室」「课程回放」「自点播」「第三几节课」「课堂逐字稿」「复习重点」「考前冲」「模拟卷」等关键词，或者直接点名sdu-smart-classroom-review，例如：
 直接对ai说：使用sdu-smart-classroom-review帮助我总结xxx课程复习重点
-3.按技能引导提供课程名称、上课地点（图西/电子楼（松信楼）/图东/文学楼）并完成登录 5.帮助ai完成登录并提供课程信息后，ai代理就可以自动化整理啦
+- 按技能引导提供课程名称、上课地点（图西/电子楼（松信楼）/图东/文学楼）并完成登录
+- 帮助ai完成登录并提供课程信息后，ai代理就可以自动化整理啦
 
 ## 依赖
 
